@@ -17,7 +17,7 @@ fun main(){
 
     while(true){
 
-        println("==============================Hello Wo rld===================================");
+        println("==============================Student Course Register System===================================");
         println("1. Register ${red}New${reset} Entity.Student")
         println("2. Create ${red}New${reset} course")
         println("3. Enroll student in course")
